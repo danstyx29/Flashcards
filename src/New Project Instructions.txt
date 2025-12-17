@@ -1,0 +1,4 @@
+1) Make a folder
+2) open in VSCode
+3) Open terminal 
+4) type "dotnet new console"

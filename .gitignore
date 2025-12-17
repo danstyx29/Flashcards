@@ -1,0 +1,26 @@
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userprefs
+*.vscode/
+.vs/
+.idea/
+
+# OS artifacts
+.DS_Store
+
+# Logs and backups
+*.log
+*.orig
+*.tmp
+
+# Dotnet tooling
+*.dbmdl
+*.VC.db
+*.pidb
+*.svclog
+*.sln.docstates

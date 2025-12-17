@@ -1,0 +1,10 @@
+terminal->new terminal
+dotnet console new
+dotnet add package MySqlConnector
+
+Flashcard class is defined in Common project.
+This needs to be added to this project as a reference
+
+    dotnet add reference ../FlashcardEngine
+
+    

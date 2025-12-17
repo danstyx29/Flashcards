@@ -1,0 +1,16 @@
+Subject	Question 	Question Type	Answer 	Answer type	tags	owner
+Maths	"Stretch in the y-axis, Scale Factor C"	text	y = cf(x)	text	"graphs,maths,equation"	admin
+Maths	"Stretch in the x-axis, Scale factor 1/x (x^-1)"	text	y = f(cx)	text	"graphs,maths,equation"	admin
+Maths	Reflection in the x-axis	text	y = -f(x)	text	"graphs,maths,equation"	admin
+Maths	Reflection in the y-axis	text	y = f(-x)	text	"graphs,maths,equation"	admin
+Maths	Radians to Degrees Conversion	text	Rad x 180/Pi	text	"maths,trig,equation"	admin
+Physics	Simple Harmonic Motion	text	the back and forth vibratory motion of a swinging pendulum.	text	"physics,FMechanics, mechanics"	admin
+Physics	what is _ in SHM	text	Angular Frequency	text	"physics,measurementsAndErrors"	admin
+Physics	SI unit for temperature	text	kelvin: K	text	"physics,measurementsAndErrors"	admin
+Physics	What is Resolution	text	Smallest measurable change in the quantity being measured.	text	"physics,measurementsAndErrors"	admin
+Physics	What are Accurate Results	text	Results close to the true/correct answer.	text	"physics,measurementsAndErrors"	admin
+CompSci	What is a Protocol	text	Set of rules governing the exchange or transmission of data between devices.	text	"Compsci,Network"	admin
+CompSci	What is Bandwidth	text	The maximum amount of useful data transfer over a given time	text	"Compsci,Network"	admin
+CompSci	What is a Router	text	Connects network and monitors/regulates traffic between two networks.	text	"Compsci,Network"	admin
+CompSci	What is a Higher-Order Function	text	a function that takes a function as input (or reports a function as output).	text	"Compsci,functions"	admin
+CompSci	What is the Accumulator	text	Stores the result of the ALU operation	text	"Compsci,CPU,Hardware"	admin
